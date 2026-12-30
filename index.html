@@ -22,7 +22,7 @@
     <style>
       a {
           display: inline-block; /* Allows proper spacing and padding */
-          border: 2px solid #007BFF; /* Thickness, style, and color */
+          /*border: 2px solid #007BFF;  Thickness, style, and color */
           padding: 8px 16px; /* Adds space between text and border */
           text-decoration: none; /* Removes the default underline */
       }
@@ -104,7 +104,7 @@
       }
     </style>
   </head>
-  <body>
+  <body style="background-color: #DDD5F3">
     <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
       <symbol id="check2" viewBox="0 0 16 16">
         <path
@@ -201,9 +201,16 @@
       </ul>
     </div>
     <main>
-      <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary">
+      <nav style="min-height: 70px; height: 60px;" class="navbar sticky-top navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
-          <a class="navbar-brand" href="#">Ghayad Jobs</a>
+          <a class="navbar-brand" href="#">
+            <img
+              src="./img/ghayad_jobs_logo_t.png"
+              alt=""
+              width="100px"
+              height="100px"
+            /> 
+          </a>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
@@ -217,9 +224,6 @@
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#career">Career Services</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#mentoring">Mentoring</a>
               </li>
 	      <li class="nav-item">
                 <a class="nav-link" href="#certificates">Certificates</a>
@@ -240,13 +244,8 @@
           class="d-block mx-auto mb-4"
           src="./img/ghayad_jobs_logo.png"
           alt=""
-          width="300"
-          height="300"
-        /> 
-        <img
-          class="d-block mx-auto mb-4"
-          src="./img/ghayad_jobs_logo_t.png"
-          alt=""
+          padding="0"
+          margin-top="111px"
           width="300"
           height="300"
         /> 
@@ -456,20 +455,6 @@
         </div>
       </div>
       <div class="b-example-divider"></div>
- <div class="bg-dark text-secondary px-4 py-5 text-center" id="mentoring">
-        <div class="py-5">
-          <h1 class="display-5 fw-bold text-white">Mentoring</h1>
-          <div class="col-lg-6 mx-auto">
-            <p class="fs-5 mb-4">
-              We also provide Mentoring Services.
-            </p>
-            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
-  <div class="text-center" ></div><br>
-  <hr>
-            </div>
-          </div>
-        </div>
-      </div>
 
  <div class="bg-dark text-secondary px-4 py-5 text-center" id="certificates">
         <div class="py-5">
